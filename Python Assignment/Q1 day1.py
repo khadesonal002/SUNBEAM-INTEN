@@ -1,0 +1,6 @@
+length = int(input("Enter length:"))
+breadth = int(input("Enter breadth:"))
+area = length * breadth
+perimeter = 2 *(length + breadth)
+print("Area of rectangle = ",area)
+print("Area of rectangle = ",perimeter)
